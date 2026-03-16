@@ -8,6 +8,7 @@ const getApiUrl = () => {
 }
 
 axios.defaults.baseURL = getApiUrl()
+axios.defaults.headers.common['ngrok-skip-browser-warning'] = 'true'
 
 const AuthContext = createContext(null)
 
